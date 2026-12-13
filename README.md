@@ -1,4 +1,4 @@
-# Kamera Başında Otokodlayıcılar ile Montaj Videosu Anomali Tespiti
+# Yapay Zeka Destekli Montaj Sıralamasının Otomatik Tespiti ve Denetimi
 
 Bu depo, Assembly101 tabanlı bir video anomali tespiti projesinin otokodlayıcı (autoencoder) kullanan anomali tespiti bölümünü içermektedir. Amaç, önceden çıkarılmış video ve el pozu (hand-pose) özniteliklerini kullanarak, çok açılı montaj videolarındaki anormal veya hatalı montaj eylemlerini tespit etmektir.
 
